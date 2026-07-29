@@ -1,0 +1,191 @@
+{
+    "0": {
+        "attack_name": "BENIGN",
+        "severity": "None",
+        "risk_score": 0.0,
+        "description": "Normal network traffic.",
+        "symptoms": [
+            "No malicious activity",
+            "Expected communication"
+        ],
+        "recommendations": [
+            "No action required"
+        ]
+    },
+
+    "1": {
+        "attack_name": "Bot",
+        "severity": "High",
+        "risk_score": 8.5,
+        "description": "Botnet communication detected.",
+        "symptoms": [
+            "Repeated automated requests",
+            "Suspicious outbound traffic"
+        ],
+        "recommendations": [
+            "Block infected host",
+            "Scan endpoint for malware",
+            "Reset compromised credentials"
+        ]
+    },
+
+    "2": {
+        "attack_name": "DDoS",
+        "severity": "Critical",
+        "risk_score": 9.8,
+        "description": "Distributed Denial of Service attack.",
+        "symptoms": [
+            "Huge traffic spike",
+            "Server slowdown",
+            "Resource exhaustion"
+        ],
+        "recommendations": [
+            "Enable DDoS mitigation",
+            "Rate limit traffic",
+            "Block malicious IPs",
+            "Scale infrastructure"
+        ]
+    },
+
+    "3": {
+        "attack_name": "DoS GoldenEye",
+        "severity": "High",
+        "risk_score": 8.9,
+        "description": "HTTP DoS attack using GoldenEye.",
+        "symptoms": [
+            "Excessive HTTP requests",
+            "Server overload"
+        ],
+        "recommendations": [
+            "Enable Web Application Firewall",
+            "Rate limit HTTP requests"
+        ]
+    },
+
+    "4": {
+        "attack_name": "DoS Hulk",
+        "severity": "Critical",
+        "risk_score": 9.5,
+        "description": "High-volume HTTP flooding attack.",
+        "symptoms": [
+            "CPU spike",
+            "Large request volume"
+        ],
+        "recommendations": [
+            "Block source IPs",
+            "Deploy WAF",
+            "Monitor server health"
+        ]
+    },
+
+    "5": {
+        "attack_name": "DoS SlowHTTPTest",
+        "severity": "Medium",
+        "risk_score": 7.5,
+        "description": "Slow HTTP attack consuming server connections.",
+        "symptoms": [
+            "Many slow connections",
+            "Connection exhaustion"
+        ],
+        "recommendations": [
+            "Reduce connection timeout",
+            "Enable reverse proxy"
+        ]
+    },
+
+    "6": {
+        "attack_name": "DoS Slowloris",
+        "severity": "High",
+        "risk_score": 8.4,
+        "description": "Slowloris attack keeping many HTTP sessions open.",
+        "symptoms": [
+            "Long-lived HTTP sessions",
+            "Thread exhaustion"
+        ],
+        "recommendations": [
+            "Increase worker threads",
+            "Use reverse proxy",
+            "Configure request timeout"
+        ]
+    },
+
+    "7": {
+        "attack_name": "FTP-Patator",
+        "severity": "Medium",
+        "risk_score": 7.9,
+        "description": "FTP brute-force attack.",
+        "symptoms": [
+            "Repeated FTP login attempts"
+        ],
+        "recommendations": [
+            "Lock accounts",
+            "Enable MFA",
+            "Monitor authentication logs"
+        ]
+    },
+
+    "8": {
+        "attack_name": "PortScan",
+        "severity": "High",
+        "risk_score": 8.8,
+        "description": "Port scanning activity detected.",
+        "symptoms": [
+            "Sequential connection attempts",
+            "Scanning multiple ports"
+        ],
+        "recommendations": [
+            "Block scanner",
+            "Review firewall",
+            "Audit exposed services"
+        ]
+    },
+
+    "9": {
+        "attack_name": "SSH-Patator",
+        "severity": "High",
+        "risk_score": 8.6,
+        "description": "SSH brute-force attack.",
+        "symptoms": [
+            "Repeated SSH logins",
+            "Authentication failures"
+        ],
+        "recommendations": [
+            "Disable password login",
+            "Enable MFA",
+            "Restrict SSH access"
+        ]
+    },
+
+    "10": {
+        "attack_name": "Web Attack",
+        "severity": "High",
+        "risk_score": 8.9,
+        "description": "Malicious web exploitation attempt.",
+        "symptoms": [
+            "Suspicious URLs",
+            "Unexpected web requests"
+        ],
+        "recommendations": [
+            "Enable WAF",
+            "Validate inputs",
+            "Patch web applications"
+        ]
+    },
+
+    "11": {
+        "attack_name": "Infiltration",
+        "severity": "Critical",
+        "risk_score": 10.0,
+        "description": "Internal network compromise detected.",
+        "symptoms": [
+            "Privilege escalation",
+            "Unexpected outbound communication"
+        ],
+        "recommendations": [
+            "Isolate affected host",
+            "Perform forensic analysis",
+            "Rotate credentials",
+            "Restore from backup"
+        ]
+    }
+}

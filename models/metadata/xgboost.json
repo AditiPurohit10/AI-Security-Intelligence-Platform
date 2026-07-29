@@ -1,0 +1,25 @@
+{
+    "model": "XGBoost",
+    "training_time": 374.258,
+    "prediction_time": 3.646,
+    "tuning_time": 125.68,
+    "best_score": 0.9486135375008212,
+    "best_parameters": {
+        "subsample": 0.8,
+        "n_estimators": 200,
+        "min_child_weight": 5,
+        "max_depth": 8,
+        "learning_rate": 0.1,
+        "gamma": 0,
+        "colsample_bytree": 1.0
+    },
+    "accuracy": 0.9987278834201687,
+    "balanced_accuracy": 0.9399772076974933,
+    "mcc": 0.9957811423621301,
+    "macro_precision": 0.9080265184092374,
+    "macro_recall": 0.9399772076974933,
+    "macro_f1": 0.9204157992748773,
+    "weighted_precision": 0.9988897834500521,
+    "weighted_recall": 0.9987278834201687,
+    "weighted_f1": 0.9987788481375538
+}

@@ -1,0 +1,24 @@
+{
+    "model": "CatBoost",
+    "training_time": 897.822,
+    "prediction_time": 0.881,
+    "tuning_time": 361.21,
+    "best_score": 0.9410629131389983,
+    "best_parameters": {
+        "random_strength": 2,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 5,
+        "iterations": 200,
+        "depth": 6,
+        "border_count": 32
+    },
+    "accuracy": 0.9888841871413081,
+    "balanced_accuracy": 0.9404479769518784,
+    "mcc": 0.9646639768860976,
+    "macro_precision": 0.7813357441732053,
+    "macro_recall": 0.9404479769518784,
+    "macro_f1": 0.8199205096386034,
+    "weighted_precision": 0.9953261660975096,
+    "weighted_recall": 0.9888841871413081,
+    "weighted_f1": 0.9917131760336044
+}

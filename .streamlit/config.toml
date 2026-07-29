@@ -1,0 +1,46 @@
+# ==========================================================
+# Streamlit Configuration — AI Security Intelligence Platform
+# ==========================================================
+# This file configures the Streamlit server for both local
+# development and Streamlit Community Cloud deployment.
+
+[theme]
+# Primary brand color (cyan accent)
+primaryColor           = "#00BFFF"
+
+# Dark background matching ASIP glassmorphism design
+backgroundColor        = "#050C18"
+
+# Slightly lighter surface for sidebars and secondary areas
+secondaryBackgroundColor = "#0A1525"
+
+# Primary text color
+textColor              = "#F1F5F9"
+
+# Monospace font for code blocks
+font                   = "monospace"
+
+[server]
+# Do not open browser automatically on run
+headless               = true
+
+# Allow all origins (required for Streamlit Cloud embedding)
+enableCORS             = false
+
+# Enable XSRF protection
+enableXsrfProtection   = true
+
+# Maximum upload file size in MB
+maxUploadSize          = 200
+
+[browser]
+# Show gather usage stats prompt (set false for clean UX)
+gatherUsageStats       = false
+
+[runner]
+# Fast rerun on file changes during development
+fastReruns             = true
+
+[logger]
+# Log level: "error" | "warning" | "info" | "debug"
+level                  = "warning"

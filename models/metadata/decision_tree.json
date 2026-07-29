@@ -1,0 +1,24 @@
+{
+    "model": "DecisionTree",
+    "training_time": 69.839,
+    "prediction_time": 0.674,
+    "tuning_time": 7.15,
+    "best_score": 0.9803103038476145,
+    "best_parameters": {
+        "min_samples_split": 2,
+        "min_samples_leaf": 4,
+        "max_features": null,
+        "max_depth": null,
+        "criterion": "entropy",
+        "class_weight": null
+    },
+    "accuracy": 0.9985189495120468,
+    "balanced_accuracy": 0.9309733501842953,
+    "mcc": 0.9950801527345281,
+    "macro_precision": 0.9116776797062648,
+    "macro_recall": 0.9309733501842953,
+    "macro_f1": 0.9203232595345008,
+    "weighted_precision": 0.998583810890719,
+    "weighted_recall": 0.9985189495120468,
+    "weighted_f1": 0.9985424486079008
+}
