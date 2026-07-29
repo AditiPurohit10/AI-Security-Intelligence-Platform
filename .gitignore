@@ -18,6 +18,21 @@ logs/
 
 # Reports
 reports/
+# Ignore generated reports by default
+reports/*
+
+# Keep metrics folder
+!reports/metrics/
+
+# Keep only the files needed by the dashboard
+!reports/metrics/model_results.csv
+!reports/metrics/*_metrics.csv
+!reports/metrics/*_confusion_matrix.csv
+!reports/metrics/*_classification_report.txt
+
+# Ignore very large curve files (optional)
+reports/metrics/*_roc_curves.csv
+reports/metrics/*_pr_curves.csv
 
 # Models
 models/*.pkl
